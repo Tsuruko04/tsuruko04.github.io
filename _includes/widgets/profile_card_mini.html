@@ -36,7 +36,7 @@
 
                 <div class="row small">
                     <div class="col text-center">
-                        {% if site.data.profile.email %}<a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
+                        {% if site.data.profile.email %}<a class="email-text profile-email" href="mailto:{{ site.data.profile.email | encode_email }}">
                             {{ site.data.profile.email | replace: "@", "(at)" }}
                         </a>{% endif %}
                     </div>

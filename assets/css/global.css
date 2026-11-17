@@ -154,3 +154,11 @@ div.lazy {
 /* Reserved profile sections, using the template's existing card styling. */
 .profile-placeholder { padding: 1rem; border: 1px dashed #ced4da; border-radius: .5rem; background: #fafbfc; }
 #research-interests, #education { scroll-margin-top: 90px; }
+
+/* Give the profile card enough room for the full email address. */
+.profile-sidebar { margin-bottom: 1rem; }
+.profile-content { min-width: 0; }
+.profile-email { font-size: 0.8125rem; white-space: nowrap; }
+@media (min-width: 992px) {
+    .profile-sidebar { flex: 0 0 340px; max-width: 340px; margin-bottom: 0; }
+}
