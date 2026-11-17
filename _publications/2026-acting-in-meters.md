@@ -3,6 +3,8 @@ title: "Acting in Meters: Learning Metric Interactions for Precise Robotic Manip
 # Listed on Google Scholar; full authors and submission date verified on arXiv, 2026-11-17.
 date: 2026-09-16
 selected: true
+# Teaser cropped from Figure 1 of https://arxiv.org/pdf/2609.18243v1
+cover: /assets/images/covers/acting-in-meters.png
 pub: "arXiv preprint"
 pub_date: "2026"
 authors:

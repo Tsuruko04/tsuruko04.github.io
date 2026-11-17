@@ -8,11 +8,16 @@ body_attr: >-
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
 
+<header class="mb-3">
+    <h1 class="h3">All Publications <span class="badge badge-light">{{ site.publications | size }}</span></h1>
+    <p class="text-muted mb-0">Conference papers and preprints, listed newest first.</p>
+</header>
+
 <div class="row">
     <div class="col-12 col-lg-10">
         {% for year in pubs_by_year %}
         {% assign num_papers = year.items | size %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
+        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }} <span class="badge badge-light small">{{ num_papers }}</span></h2>
         <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
             {% for item in year.items %}
                 {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
