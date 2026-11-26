@@ -27,7 +27,7 @@ Open http://localhost:5173. Jekyll rebuilds when content changes; restart it aft
 bundle exec jekyll build
 ```
 
-The generated `_site/` directory is ready for static hosting. The `baseurl` in `_config.yml` is set to `/academic-homepage` for this GitHub Pages project repository. For a root site such as `username.github.io`, leave it empty. Use a Jekyll build workflow to build and upload `_site/`; the template includes the `jekyll-email-protect` plugin. Nothing has been published automatically.
+The generated `_site/` directory is ready for static hosting. GitHub Pages builds the root site at https://tsuruko04.github.io/ from the `main` branch. Keep `baseurl` empty in `_config.yml` for this deployment.
 
 ## Content source
 
